@@ -1,0 +1,4 @@
+# Reference pretrained I-JEPA encoder for evaluation baselines
+model_id: facebook/ijepa_vith14_1k
+img_size: 224
+batch_size: 64

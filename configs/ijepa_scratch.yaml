@@ -1,0 +1,14 @@
+run_name: ijepa_scratch_ema
+img_size: 224
+patch_size: 16
+grid_size: 14
+embed_dim: 384
+depth: 6
+predictor_depth: 4
+num_heads: 6
+mask_ratio: 0.25
+ema_momentum: 0.996
+batch_size: 64
+epochs: 10
+lr: 0.0003
+weight_decay: 0.05
